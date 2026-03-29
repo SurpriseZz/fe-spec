@@ -1,0 +1,5 @@
+packages:
+  - packages/*
+
+overrides:
+  encode-fe-lint: link:packages/fe-spec/packages/encode-fe-lint

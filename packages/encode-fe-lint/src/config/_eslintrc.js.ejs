@@ -1,0 +1,9 @@
+module.exports = {
+  extends: [
+    require.resolve('<%= eslintType === 'index' ? 'encode-fe-eslint-config' :
+`encode-fe-eslint-config/${eslintType}` %>'),
+    <%_ if (enablePrettier) { _%>
+    require.resolve('eslint-config-prettier'),
+    <%_ } _%>
+  ],
+};
